@@ -1,0 +1,38 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.stats {
+  background-color: $color-primary;
+  padding: 100px 0;
+
+  @include respond(768px) {
+    padding: 70px 0;
+  }
+
+  @include respond(480px) {
+    padding: 70px 0;
+  }
+
+  &__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 28px;
+
+    @include respond(480px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__item {
+    display: flex;
+    color: #ffffff;
+
+    span {
+      font-weight: 200;
+    }
+  }
+
+  &__svg {
+    margin-right: 20px;
+  }
+}

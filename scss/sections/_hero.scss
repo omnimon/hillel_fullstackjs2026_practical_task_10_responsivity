@@ -1,0 +1,22 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.hero {
+  padding: 100px 0;
+  background-color: #eeeff1;
+
+  @include respond(768px) {
+    padding: 50px 0;
+  }
+
+  &__title {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  &__text {
+    color: $color-muted;
+    margin-bottom: 30px;
+    max-width: 540px;
+  }
+}

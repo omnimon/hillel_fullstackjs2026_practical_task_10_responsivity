@@ -1,0 +1,6 @@
+@use '../abstracts/variables' as *;
+
+.container {
+  width: min($container-width, calc(100% - $container-padding-x));
+  margin: 0 auto;
+}

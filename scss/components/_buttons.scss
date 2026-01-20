@@ -1,0 +1,21 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  font-weight: 500;
+
+  @include respond(480px) {
+    width: 100%;
+    text-align: center;
+  }
+
+  &--primary {
+    background-color: $color-primary;
+    color: #ffffff;
+    text-transform: uppercase;
+
+    @include interactive-opacity(0.9, 0.8);
+  }
+}

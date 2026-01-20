@@ -1,0 +1,17 @@
+// Media query mixin
+@mixin respond($max-width) {
+  @media (max-width: $max-width) {
+    @content;
+  }
+}
+
+// Hover / active states mixin
+@mixin interactive-opacity {
+  &:hover {
+    opacity: 0.9;
+  }
+
+  &:active {
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,13 @@
+// SCSS variables (we're replacing CSS :root vars)
+$color-primary: #34547a;
+$color-text: #333;
+$color-bg: #ffffff;
+$color-muted: #727272;
+
+$container-width: 1110px;
+$container-padding-x: 40px;
+
+$breakpoints: (
+  md: 768px,
+  sm: 480px,
+);
